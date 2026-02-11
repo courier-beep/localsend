@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CK Fast Courier - Sydney's Fastest Delivery</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome for icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Montserrat', sans-serif; background:#fdf7f0; color:#333; line-height:1.5; }
+
+  header {
+    background:#222; color:#ffd700; display:flex; justify-content:space-between; align-items:center;
+    padding:15px 20px; position:sticky; top:0; z-index:100; box-shadow:0 2px 6px rgba(0,0,0,0.3);
+  }
+  header .logo { font-size:22px; font-weight:700; }
+  nav ul { display:flex; list-style:none; gap:10px; }
+  nav a { color:#ffd700; text-decoration:none; font-weight:500; }
+  nav a:hover { color:#fff; }
+
+  #home {
+    background:url('https://via.placeholder.com/1200x500') center/cover no-repeat;
+    color:#fff; text-align:center; height:350px;
+    display:flex; flex-direction:column; justify-content:center; align-items:center;
+    text-shadow:2px 2px 5px #000;
+  }
+  #home h1 { font-size:28px; margin-bottom:10px; }
+  #home p { font-size:16px; }
+
+  section { padding:50px 20px; max-width:1000px; margin:auto; }
+  h2 { font-size:24px; color:#222; margin-bottom:20px; text-align:center; }
+
+  .services, .pricing-cards, .tracking-cards { display:flex; flex-wrap:wrap; gap:15px; justify-content:center; }
+  .card {
+    background:#fff; border-radius:12px; padding:15px; width:260px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s;
+  }
+  .card:hover { transform:translateY(-3px); }
+  .card img { width:100%; border-radius:8px; margin-bottom:10px; }
+  .card h3 { margin-bottom:10px; font-size:18px; color:#222; }
+  .card p { font-size:14px; color:#555; }
+
+  .pricing-cards .card button {
+    margin-top:10px; background:#0070ba; color:#fff; border:none;
+    padding:8px 12px; border-radius:5px; cursor:pointer; font-weight:600;
+  }
+  .pricing-cards .card button:hover { background:#005ea6; }
+
+  .tracking-status { display:flex; flex-direction:column; gap:8px; }
+  .status-step { padding:8px; border-left:4px solid #ffd700; background:#f9f9f9; border-radius:5px; }
+  .status-step.completed { border-color:#28a745; }
+  .status-step span { font-weight:700; }
+
+  form { display:flex; flex-direction:column; gap:12px; max-width:400px; margin:auto; }
+  input, textarea { padding:8px; border:1px solid #ccc; border-radius:5px; font-size:14px; }
+  button.submit {
+    background:#ffd700; color:#222; border:none; font-weight:700;
+    padding:10px; border-radius:5px; cursor:pointer;
+  }
+  button.submit:hover { background:#e6c200; }
+
+  footer { text-align:center; padding:15px; background:#222; color:#ffd700; font-size:14px; }
+
+  .social-links {
+    position:fixed; bottom:15px; right:15px;
+    display:flex; flex-direction:column; gap:10px; z-index:100;
+  }
+  .social-links a {
+    width:45px; height:45px; display:flex; justify-content:center;
+    align-items:center; border-radius:50%; color:#fff; font-size:20px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.3); text-decoration:none;
+  }
+  .social-links a.whatsapp { background:#25d366; }
+  .social-links a.facebook { background:#3b5998; }
+  .social-links a:hover { opacity:0.8; }
+
+  @media(max-width:600px){
+    header { flex-direction:column; gap:10px; }
+    nav ul { flex-direction:column; gap:8px; }
+    .services, .pricing-cards, .tracking-cards { flex-direction:column; align-items:center; }
+    #home { height:300px; }
+    #home h1 { font-size:24px; }
+    #home p { font-size:14px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">CK Fast Courier</div>
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#tracking">Tracking</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home">
+  <h1>CK Fast Courier</h1>
+  <p>Reliable & Fast Courier Service Across Sydney</p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <img src="https://via.placeholder.com/260x150" alt="Same-day delivery">
+      <h3>Same‑Day Delivery</h3>
+      <p>Fastest delivery within the city on the same day.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/260x150" alt="Next-day delivery">
+      <h3>Next‑Day Delivery</h3>
+      <p>Reliable next‑day service for all Sydney suburbs.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/260x150" alt="Business contracts">
+      <h3>Business Contract Deliveries</h3>
+      <p>Custom solutions for business & corporate clients.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/260x150" alt="Parcel tracking">
+      <h3>Parcel Tracking</h3>
+      <p>Track your parcel in real‑time via our platform.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <h2>Pricing</h2>
+  <div class="pricing-cards">
+    <div class="card">
+      <h3>Small Parcel</h3>
+      <p>$10</p>
+      <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+        <input type="hidden" name="cmd" value="_xclick">
+        <input type="hidden" name="business" value="C.k_s@icloud.com">
+        <input type="hidden" name="item_name" value="Small Parcel Delivery">
+        <input type="hidden" name="amount" value="10.00">
+        <input type="hidden" name="currency_code" value="AUD">
+        <button type="submit">Pay $10</button>
+      </form>
+    </div>
+    <div class="card">
+      <h3>Medium Parcel</h3>
+      <p>$15</p>
+      <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+        <input type="hidden" name="cmd" value="_xclick">
+        <input type="hidden" name="business" value="C.k_s@icloud.com">
+        <input type="hidden" name="item_name" value="Medium Parcel Delivery">
+        <input type="hidden" name="amount" value="15.00">
+        <input type="hidden" name="currency_code" value="AUD">
+        <button type="submit">Pay $15</button>
+      </form>
+    </div>
+    <div class="card">
+      <h3>Large Parcel</h3>
+      <p>$25</p>
+      <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+        <input type="hidden" name="cmd" value="_xclick">
+        <input type="hidden" name="business" value="C.k_s@icloud.com">
+        <input type="hidden" name="item_name" value="Large Parcel Delivery">
+        <input type="hidden" name="amount" value="25.00">
+        <input type="hidden" name="currency_code" value="AUD">
+        <button type="submit">Pay $25</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="tracking">
+  <h2>Parcel Tracking</h2>
+  <div class="tracking-cards">
+    <div class="card tracking-status">
+      <h3>Tracking #12345</h3>
+      <div class="status-step completed"><span>Picked Up:</span> 10 Feb 2026</div>
+      <div class="status-step completed"><span>In Transit:</span> 11 Feb 2026</div>
+      <div class="status-step"><span>Out for Delivery:</span> Pending</div>
+      <div class="status-step"><span>Delivered:</span> Pending</div>
+    </div>
+    <div class="card tracking-status">
+      <h3>Tracking #67890</h3>
+      <div class="status-step completed"><span>Picked Up:</span> 09 Feb 2026</div>
+      <div class="status-step completed"><span>In Transit:</span> 10 Feb 2026</div>
+      <div class="status-step completed"><span>Out for Delivery:</span> 11 Feb 2026</div>
+      <div class="status-step"><span>Delivered:</span> Pending</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form action="https://formspree.io/f/xykdkdor" method="POST">
+    <label>
+      Your Name:
+      <input type="text" name="name" placeholder="Your Name" required>
+    </label>
+    <label>
+      Your Email:
+      <input type="email" name="email" placeholder="Your Email" required>
+    </label>
+    <label>
+      Your Message:
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+    </label>
+    <button type="submit" class="submit">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2026 CK Fast Courier. All rights reserved.</p>
+</footer>
+
+<!-- Floating Social Links -->
+<div class="social-links">
+  <a href="https://wa.me/61423541758" target="_blank" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+  <a href="https://www.facebook.com/share/1884sc2f3j/?mibextid=wwXIfr" target="_blank" class="facebook"><i class="fab fa-facebook-f"></i></a>
+</div>
+
+</body>
+</html>
